@@ -1466,27 +1466,29 @@
             </div>
             <div class="bg-bg-secondary p-8 rounded-2xl border border-border-subtle" x-file-name="Footer"
               x-line-number="64" x-component="div" x-id="Footer_64" x-dynamic="false">
-              <form class="space-y-4" x-file-name="Footer" x-line-number="65" x-component="form" x-id="Footer_65"
+              <form id="contactForm" class="space-y-4" x-file-name="Footer" x-line-number="65" x-component="form" x-id="Footer_65"
                 x-dynamic="false">
+                <div id="formMessage" class="hidden mb-4 p-4 rounded-xl text-sm"></div>
                 <div x-file-name="Footer" x-line-number="66" x-component="div" x-id="Footer_66" x-dynamic="false"><label
                     class="block text-sm font-medium mb-2 text-text-secondary" x-file-name="Footer" x-line-number="67"
                     x-component="label" x-id="Footer_67" x-dynamic="false">Name</label><input
                     class="w-full bg-bg-primary border border-border-primary rounded-xl px-4 py-3 text-text-primary focus:outline-none focus:border-neon-primary focus:ring-1 focus:ring-neon-primary/50 transition-all"
                     placeholder="Jane Doe" x-file-name="Footer" x-line-number="68" x-component="input" x-id="Footer_68"
-                    x-dynamic="false" type="text" value="" name="name"></div>
+                    x-dynamic="false" type="text" value="" name="name" id="name" required></div>
                 <div x-file-name="Footer" x-line-number="78" x-component="div" x-id="Footer_78" x-dynamic="false"><label
                     class="block text-sm font-medium mb-2 text-text-secondary" x-file-name="Footer" x-line-number="79"
                     x-component="label" x-id="Footer_79" x-dynamic="false">Email</label><input
                     class="w-full bg-bg-primary border border-border-primary rounded-xl px-4 py-3 text-text-primary focus:outline-none focus:border-neon-primary focus:ring-1 focus:ring-neon-primary/50 transition-all"
                     placeholder="jane@brand.com" x-file-name="Footer" x-line-number="80" x-component="input"
-                    x-id="Footer_80" x-dynamic="false" type="email" value="" name="email"></div>
+                    x-id="Footer_80" x-dynamic="false" type="email" value="" name="email" id="email" required></div>
                 <div x-file-name="Footer" x-line-number="90" x-component="div" x-id="Footer_90" x-dynamic="false"><label
                     class="block text-sm font-medium mb-2 text-text-secondary" x-file-name="Footer" x-line-number="91"
                     x-component="label" x-id="Footer_91" x-dynamic="false">Project Details</label><textarea
-                    name="project_details"
+                    name="project_details" id="project_details"
                     class="w-full bg-bg-primary border border-border-primary rounded-xl px-4 py-3 text-text-primary focus:outline-none focus:border-neon-primary focus:ring-1 focus:ring-neon-primary/50 transition-all h-32"
                     placeholder="Tell me about your CRO goals..." x-file-name="Footer" x-line-number="92"
-                    x-component="textarea" x-id="Footer_92" x-dynamic="false"></textarea></div><button
+                    x-component="textarea" x-id="Footer_92" x-dynamic="false" required></textarea></div><button
+                  type="submit"
                   class="relative font-semibold rounded-neon transition-all duration-200 overflow-hidden flex items-center justify-center bg-neon-primary text-bg-primary hover:bg-neon-hover hover:-translate-y-[1px] active:translate-y-0 active:bg-neon-pressed hover:shadow-[0_8px_25px_rgba(218,255,1,0.3)] min-h-[52px] px-8 text-base w-full"
                   x-file-name="Footer" x-line-number="101" x-component="NeonButton" x-id="Footer_101" x-dynamic="true"
                   tabindex="0"><span
